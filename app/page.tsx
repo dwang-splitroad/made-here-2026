@@ -123,6 +123,22 @@ const sponsorTiers: SponsorTier[] = [
     ],
   },
   {
+    label: "Nitinol Sponsor",
+    prominent: true,
+    weight: 92,
+    maxHeight: 70,
+    maxWidth: 225,
+    sponsors: [
+      // Confirmed per the organizers, 12/2/2026
+      {
+        name: "Zimmer Biomet",
+        src: "/zimmer-biomet-logo.png",
+        width: 1600,
+        height: 288,
+      },
+    ],
+  },
+  {
     label: "Polyethylene Sponsors",
     weight: 80,
     maxHeight: 60,
