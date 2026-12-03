@@ -608,7 +608,7 @@ export default function Home() {
                 ],
               },
               {
-                time: "6:30 p.m.",
+                time: "7:30 p.m.",
                 label: "Showcase",
                 details: [
                   "See participating manufacturers demonstrate their capabilities and expertise.",

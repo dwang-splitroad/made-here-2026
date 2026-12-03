@@ -20,7 +20,7 @@ const eveningParts = [
     body: "The evening starts the moment you walk in. Meet orthopedic manufacturers, suppliers, and industry leaders before the program begins. No agenda, no assigned seats.",
   },
   {
-    when: "6:30 p.m. · Following the panel",
+    when: "7:30 p.m. · Following the panel",
     title: "The Showcase",
     body: "After dinner and the panel, the showcasing companies take the stage for a series of fun, fast-paced, 90-second presentations. Each company highlights its capabilities and the work it does for the orthopedic industry, built around this year's technical focus, Advanced Axis CNC Milling. It's a quick, engaging way to discover what each manufacturer does and connect with the people behind it.",
   },
