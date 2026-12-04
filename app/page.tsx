@@ -140,7 +140,8 @@ const sponsorTiers: SponsorTier[] = [
   },
   {
     label: "Polyethylene Sponsors",
-    weight: 80,
+    // 77 (not 80) so ten logos split five and five instead of leaving one alone on a third row
+    weight: 77,
     maxHeight: 60,
     maxWidth: 190,
     sponsors: [
@@ -203,6 +204,13 @@ const sponsorTiers: SponsorTier[] = [
         src: "/medartis-logo.png",
         width: 1259,
         height: 226,
+      },
+      // Confirmed per the organizers, 12/4/2026
+      {
+        name: "PT Solutions",
+        src: "/pt-solutions-logo.png",
+        width: 1513,
+        height: 345,
       },
     ],
   },
