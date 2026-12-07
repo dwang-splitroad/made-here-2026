@@ -57,7 +57,7 @@ export default function WhyAttendPage() {
     {
       icon: Wine,
       title: "After-Party Access",
-      body: "Keep the conversations going at Anthology Whiskey Room, with a complimentary drink and hors d'oeuvres.",
+      body: "Keep the conversations going at Anthology Whiskey Room, with a complimentary drink.",
     },
   ]
 

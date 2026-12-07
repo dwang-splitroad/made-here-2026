@@ -230,6 +230,8 @@ const sponsorTiers: SponsorTier[] = [
       { name: "Wabash Valley Power Alliance" },
       // Added per the organizers, 11/19/2026
       { name: "Clover Machinery Movers" },
+      // Added per the organizers, 12/7/2026
+      { name: "The Classic Cottage LLC" },
     ],
   },
   // Separate sponsorship; listed after the regular tiers per the organizers (11/2/2026)
@@ -633,7 +635,7 @@ export default function Home() {
                 label: "After-party at Anthology Whiskey Room",
                 details: [
                   "Keep the conversations going in a relaxed setting with fellow attendees and industry partners.",
-                  "Included with registration, featuring admission, a complimentary drink, and hors d'oeuvres.",
+                  "Included with registration, featuring admission and a complimentary drink.",
                 ],
               },
             ].map(({ time, label, details }) => (
