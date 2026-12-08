@@ -140,10 +140,11 @@ const sponsorTiers: SponsorTier[] = [
   },
   {
     label: "Polyethylene Sponsors",
-    // 77 (not 80) so ten logos split five and five instead of leaving one alone on a third row
-    weight: 77,
+    weight: 80,
     maxHeight: 60,
     maxWidth: 190,
+    // Eleven logos: this wraps them four, four and three instead of leaving one alone on a third row
+    rowMaxWidth: 912,
     sponsors: [
       {
         name: "ARCO Design/Build",
@@ -211,6 +212,13 @@ const sponsorTiers: SponsorTier[] = [
         src: "/pt-solutions-logo.png",
         width: 1513,
         height: 345,
+      },
+      // Added per the organizers, 12/8/2026
+      {
+        name: "Enovis",
+        src: "/enovis-logo.png",
+        width: 1613,
+        height: 392,
       },
     ],
   },
